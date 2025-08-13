@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receita de Panqueca</title>
+</head>
+<body>
+   
+    <h1>Receita de Panqueca Americana</h1>
+    <p>Uma receita simples e deliciosa para fazer em casa!</p>
+
+    <h2>Ingredientes</h2>
+    <ul>
+        <li>1 lata de leite condensado</li>
+        <li>2 colheres de sopa de açucar</li>
+        <li>1 colher de sopa de fermento</li>
+        <li>1 caixa de creme de leite</li>
+        <li>1 colher de chá de baunilha</li>
+        <li>1 xícara e um terço de farinha de trigo</li>
+        <li>2 barras de chocolate ao leite</li>
+        <li>1 ovo</li>
+        <li>250mL de leite</li>
+        <li>1 colher de sopa de óleo</li>
+    </ul>
+
+    <h2>Modo de Preparo</h2>
+    <ol>
+        <li>Em uma panela, cozinhe o leite condensado por 35 minutos até virar doce de leite, após isso, adicione creme de leite a gosto</li>
+        <li>Derreta o chocolate e adicione creme de leite a gosto</li>
+        <li>Misture todos os outros ingredientes até formar uma massa homogênea </li>
+        <li>Faça pequenas bolinhas com a massa em uma frigideira untada, coloque em um prato e jogue as duas coberturas por cima da massa</li>
+    </ol>
+
+</body>
+</html>
